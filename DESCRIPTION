@@ -1,0 +1,14 @@
+Package: puppies
+Type: Package
+Title: Program Probabilistic Simulations and Plot Results
+Version: 1.2
+Date: 2025-01-31
+Author: Paul Thomas Britton
+Maintainer: Paul Thomas Britton <paul.t.britton@nasa.gov>
+Description: The 'puppies' (Programmable Uncertain Parameter Propagation Into Equations Software) collection functions and methods harmonize to assist with programming simulations, probabilistic models and uncertainty analysis.  The propagation of random samples through equations and logic gates becomes easy while summaries and plots can be customized and programmatically updated as model logic and data analyses vary.
+Imports: stats, graphics, grDevices
+License: file LICENSE
+NeedsCompilation: no
+Packaged: 2025-01-31 21:04:19 UTC; ptbritto
+Suggests: testthat (>= 3.0.0), tools
+Config/testthat/edition: 3

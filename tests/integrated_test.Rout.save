@@ -1,0 +1,51 @@
+
+R version 4.1.0 (2021-05-18) -- "Camp Pontanezen"
+Copyright (C) 2021 The R Foundation for Statistical Computing
+Platform: x86_64-w64-mingw32/x64 (64-bit)
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> library(puppies)
+> set.seed(31)
+> 
+> x <- runif(300, 0.66, 1)
+> y <- rbeta(300, 2, 50)
+> z <- not(x) %or% mn(y, 2, 3)
+> a <- as.pnumeric(runif(200, 0.5, 1))
+> b <- as.pnumeric(rbeta(200, 2.5, 10))
+> x_aa <- not(x)
+> y_aa <- mn(y, 2, 3)
+> if (all(or("??aa") == z)) print("or() character method passed")
+[1] "or() character method passed"
+> if (all(and("??aa") == and(x_aa, y_aa))) print("and() character method passed")
+[1] "and() character method passed"
+> print(fournum(x = "??aa"))
+             x_aa         y_aa
+fif    0.01876061 0.0001557152
+median 0.16231702 0.0032081428
+mean   0.16612813 0.0064838416
+nfi    0.32919708 0.0227376454
+> scatterbar(not(x), y, z, a & b, main = "Integrated Test", col = cfreq("gray", "blue"))
+> m <- psummary(not(x), y, z, a & b, s = c("mean", "mc"))
+> w <- whisker(m[1, ])
+> wtext(w, pos = 1, text = formmat(m[1, ], f = onein, d = 2))
+> wtext(w, pos = 2, text = formmat(m[2, ], f = per, d = 2))
+> 
+> h <- tools::md5sum("Rplots.pdf")
+> print(h)
+                        Rplots.pdf 
+"d41d8cd98f00b204e9800998ecf8427e" 
+> 
+> proc.time()
+   user  system elapsed 
+   0.15    0.06    0.21 

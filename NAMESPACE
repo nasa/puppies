@@ -1,0 +1,169 @@
+#
+# import section
+#
+####################
+
+# formmat
+# no imports
+
+# colorfreq
+importFrom("stats", "density", "splinefun")
+importFrom("grDevices", "col2rgb", "gray", "hsv", "rgb2hsv")
+
+# metatools
+# no imports
+
+# pnumeric
+importFrom("stats", "pbinom")
+
+# psummary
+importFrom("stats", "median", "quantile")
+
+# scatterbar
+importFrom("graphics", "abline", "axis", "box", "mtext", "par",
+	"plot.new", "plot.window", "segments", "title")
+
+
+#
+# S3method section
+#
+############################
+
+# pnumeric
+S3method('!', pnumeric)
+
+S3method(and, numeric)
+S3method(and, character)
+S3method(and, default)
+S3method('&', pnumeric)
+
+S3method(or, numeric)
+S3method(or, character)
+S3method(or, default)
+S3method('|', pnumeric)
+
+# psummary
+S3method(psummary, numeric)
+S3method(psummary, character)
+S3method(psummary, default)
+
+
+
+#
+# export section
+#
+###########################
+
+
+# fm_formmat.R
+export(
+	formmat
+)
+
+# fm_num2str.R
+export(
+	sci,
+	dec,
+	per,
+	dol,
+	cent,
+	deg,
+	onein
+)
+
+# fm_round.R
+export(roundU, roundD, roundC, signifU, signifD, signifC)
+
+# mt_pattern.R
+export(
+ 	wild2rx
+)
+
+# pn_pnumeric.R
+export(
+	isnot_probability,
+	is_probability,
+	all_probability,
+	as.pnumeric,
+	is.pnumeric,
+	pnumeric
+)
+
+# pn_logic.R
+export(
+	not,
+	'!.pnumeric',
+	mn,
+	'%and%',
+	'&.pnumeric',
+	and,
+	and.numeric,
+	and.character,
+	and.default,
+	'%or%',
+	'|.pnumeric',
+	or,
+	or.numeric,
+	or.character,
+	or.default
+)
+
+# ps_psummary.R
+export(
+	psummary,
+	new_psummary,
+	psummary.numeric,
+	psummary.character,
+	psummary.default
+)
+
+# ps_pstats.R
+export(
+	fif,
+	nfi,
+	ef,
+	mc
+)
+
+# ps_z_fournum.R
+export(
+	twonum,
+	fournum
+)
+
+# sb_scatterbar.R
+export(scatterbar) 
+
+# sb_whisker.R
+export(whisker, wtext)
+
+# sb_barcolor.R
+export(gfreq, cfreq)
+
+
+# cf_colorfreq.R
+# cf_grayfreq.R
+# cf_hsvfreq.R
+# cf_rgbfreq.R
+# cf_shade.R
+ 
+# mt_argtools.R
+#export(
+# 	capture_expression,
+# 	complete_names
+#)
+
+# mt_error.R
+#export(
+#	warnif,
+#	warnifnot
+#)
+
+# mt_filter.R
+#export(
+#	bfilter,
+#	nfilter,
+#	ofilter
+#)
+
+# mt_wid2rx.R
